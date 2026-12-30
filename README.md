@@ -19,3 +19,4 @@ cmake -S . -B build -DJUCE_DIR=/pfad/zu/JUCE
 cmake --build build --config Release --parallel
 ```
 Ohne `JUCE_DIR` lädt CMake JUCE 9.0.7 automatisch per `FetchContent`.
+
